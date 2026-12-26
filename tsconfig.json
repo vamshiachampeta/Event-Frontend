@@ -1,11 +1,8 @@
+
 {
   "compilerOptions": {
     "target": "ES2017",
-    "lib": [
-      "dom",
-      "dom.iterable",
-      "esnext"
-    ],
+    "lib": ["dom", "dom.iterable", "esnext"],
     "allowJs": true,
     "skipLibCheck": true,
     "strict": true,
@@ -22,9 +19,7 @@
       }
     ],
     "paths": {
-      "@/*": [
-        "./*"
-      ]
+      "@/*": ["./*"]
     },
     "esModuleInterop": true
   },
@@ -37,6 +32,13 @@
     "**/*.mts"
   ],
   "exclude": [
-    "node_modules"
+    "node_modules",
+    "prisma.config.ts",
+    "prisma/**",
+    "src/server.ts",
+    "src/leads.ts",
+    "src/dashboard.ts",
+    "src/allocation.ts",
+    "src/prisma.ts"
   ]
 }
